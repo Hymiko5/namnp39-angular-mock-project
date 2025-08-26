@@ -1,0 +1,136 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin",
+      "email": "admin@example.com",
+      "role": "admin",
+      "name": "Admin User",
+      "status": "active",
+      "lastLogin": "2025-08-01T05:55:12.725Z"
+    },
+    {
+      "id": "2",
+      "username": "user_alpha",
+      "password": "user",
+      "email": "user_alpha@example.com",
+      "role": "user",
+      "name": "Alpha User",
+      "status": "active",
+      "lastLogin": "2025-08-01T05:10:59.466Z"
+    },
+    {
+      "id": "3",
+      "username": "user_beta",
+      "password": "user",
+      "email": "user_beta@example.com",
+      "role": "user",
+      "name": "Beta User",
+      "status": "inactive"
+    },
+    {
+      "id": "4",
+      "username": "user_gamma",
+      "password": "user",
+      "email": "user_gamma@example.com",
+      "role": "user",
+      "name": "Gamma User",
+      "status": "pending"
+    },
+    {
+      "id": "5",
+      "username": "user_delta",
+      "password": "user",
+      "email": "user_delta@example.com",
+      "role": "user",
+      "name": "Delta User",
+      "status": "active"
+    },
+    {
+      "id": "6",
+      "username": "user_epsilon",
+      "password": "user",
+      "email": "user_epsilon@example.com",
+      "role": "user",
+      "name": "Epsilon User",
+      "status": "inactive"
+    },
+    {
+      "id": "7",
+      "username": "user_zeta",
+      "password": "user",
+      "email": "user_zeta@example.com",
+      "role": "user",
+      "name": "Zeta User",
+      "status": "pending"
+    },
+    {
+      "id": "8",
+      "username": "user_eta",
+      "password": "user",
+      "email": "user_eta@example.com",
+      "role": "user",
+      "name": "Eta User",
+      "status": "active"
+    },
+    {
+      "id": "10",
+      "username": "owner",
+      "password": "owner",
+      "email": "user_theta2@example.com",
+      "role": "owner",
+      "name": "Owner",
+      "status": "active",
+      "lastLogin": "2025-08-01T06:05:08.139Z"
+    },
+    {
+      "username": "Test user",
+      "email": "test@fpt.com",
+      "role": "Admin",
+      "name": "Test user",
+      "status": "pending",
+      "id": "etGiwJR"
+    },
+    {
+      "username": "test",
+      "email": "test@gmail.com",
+      "role": "User",
+      "name": "test",
+      "status": "pending",
+      "id": "eyYxOhs"
+    },
+    {
+      "username": "test",
+      "email": "test@gm.com",
+      "role": "User",
+      "name": "test",
+      "status": "pending",
+      "id": "ZZDi-yp"
+    },
+    {
+      "username": "test",
+      "email": "test@gm.com",
+      "role": "User",
+      "name": "test",
+      "status": "pending",
+      "id": "RtiB68_"
+    },
+    {
+      "username": "Test user 2",
+      "email": "test@test.com",
+      "role": "User",
+      "name": "Test user 2",
+      "status": "pending",
+      "id": "MJ_kW4I"
+    },
+    {
+      "username": "Test user new 2",
+      "email": "new@g.com",
+      "role": "User",
+      "name": "Test user new 2",
+      "status": "pending",
+      "id": "ldAsg-q"
+    }
+  ]
+}
